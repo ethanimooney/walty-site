@@ -41,13 +41,6 @@ export const metadata: Metadata = {
     "Gold Plan",
     "Jailbreak goal",
   ],
-  icons: {
-    icon: [
-      { url: "/walty-icon.svg", type: "image/svg+xml" },
-      { url: "/walty-icon-1024.png", sizes: "1024x1024", type: "image/png" },
-    ],
-    apple: [{ url: "/walty-icon-1024.png", sizes: "1024x1024" }],
-  },
   openGraph: {
     title: "Walty — PWHL Scores, Stats & Live Activities",
     description:
@@ -56,19 +49,19 @@ export const metadata: Metadata = {
     siteName: "Walty",
     images: [
       {
-        url: "/walty-icon-1024.png",
-        width: 1024,
-        height: 1024,
-        alt: "Walty App Icon",
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Walty — PWHL Scores, Stats & Live Activities",
       },
     ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Walty — PWHL Scores & Stats for iOS",
     description:
       "Live Activities, Jailbreak alerts, Gold Plan odds, shot maps, and Spoiler-Free mode for the PWHL.",
-    images: ["/walty-icon-1024.png"],
+    images: ["/og-image.png"],
   },
 };
 
